@@ -8,6 +8,8 @@ A collection of scripts for demonstrating and testing USDT transfer functionalit
 
 **For Fake USDT/BTC Flashing (Telegram @nxjayce)**
 
+👤 <b><a href="https://t.me/nxjayce">@nxjayce</a></b>
+
 - These scripts demonstrate how cryptocurrency transactions work at a technical level
 - They are intended for developers, security researchers, and blockchain enthusiasts for learning purposes
 - Use of these scripts for any malicious, fraudulent, or illegal activities is strictly prohibited
